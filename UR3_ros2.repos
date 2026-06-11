@@ -1,0 +1,49 @@
+repositories:
+  src/Universal_Robots_Client_Library:
+    type: git
+    url: https://github.com/UniversalRobots/Universal_Robots_Client_Library.git
+    version: 8f35234a2e909b28f36862a449c728300596651d
+  src/Universal_Robots_ROS2_Description:
+    type: git
+    url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Description.git
+    version: 26d308f7cc4608d0d0697d973cca521d53798bbc
+  src/Universal_Robots_ROS2_Driver:
+    type: git
+    url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver.git
+    version: e5daec36dbe26e3b1f75d63fc9a128ba827400d2
+  src/Universal_Robots_ROS2_Gazebo_Simulation:
+    type: git
+    url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Gazebo_Simulation.git
+    version: 93b25c6aae7efd4845633cd01f45403a2cc592e6
+  src/control_msgs:
+    type: git
+    url: https://github.com/ros-controls/control_msgs.git
+    version: 107bd82a1505a5d607821d23171499c29951b671
+  src/control_toolbox:
+    type: git
+    url: https://github.com/ros-controls/control_toolbox.git
+    version: 01a3ded61176121f1112f46eba6e7cab0209a090
+  src/kinematics_interface:
+    type: git
+    url: https://github.com/ros-controls/kinematics_interface.git
+    version: 2794a2bb7cce19a5322810c6fa1ff31b58863998
+  src/realtime_tools:
+    type: git
+    url: https://github.com/ros-controls/realtime_tools.git
+    version: d665a6d30f5243e9af970e60f0c388bbb130bbf3
+  src/ros2_control:
+    type: git
+    url: https://github.com/ros-controls/ros2_control.git
+    version: 9317ac233f667e188f50964bca122c0943c55e3b
+  src/ros2_controllers:
+    type: git
+    url: https://github.com/ros-controls/ros2_controllers
+    version: d29a70222284da30e7c9b7c65b125a3d9cf7b4ee
+  src/ros2_RobotiqGripper:
+    type: git
+    url: https://github.com/IFRA-Cranfield/ros2_RobotiqGripper.git
+    version: 6ccf39ee61091969fc7842c80bdff212668a27b8
+  src/ur_msgs:
+    type: git
+    url: https://github.com/ros-industrial/ur_msgs.git
+    version: f1e26597bd21f6a35c50928097f365e860c0cc9e
